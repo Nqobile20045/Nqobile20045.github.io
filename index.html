@@ -1,5 +1,3 @@
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -373,6 +371,97 @@
             font-size: 12px;
         }
 
+        .project-link {
+            display: inline-block;
+            margin-top: 22px;
+            color: var(--olive);
+            font-weight: bold;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .project-link:hover {
+            color: #B77D7B;
+        }
+
+        /* FEATURED PROJECT CASE STUDY */
+
+        .project-detail {
+            margin-top: 45px;
+            background: var(--white);
+            border: 1px solid #E9DAD6;
+            border-radius: 22px;
+            padding: 35px;
+            box-shadow: 0 12px 30px rgba(65, 74, 50, 0.05);
+        }
+
+        .project-detail-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 25px;
+        }
+
+        .project-detail h3 {
+            color: var(--dark-olive);
+            font-size: 27px;
+            margin: 8px 0;
+        }
+
+        .project-detail p {
+            color: var(--muted);
+            margin-bottom: 14px;
+        }
+
+        .project-detail-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+            margin-top: 25px;
+        }
+
+        .detail-box {
+            background: var(--light-sage);
+            border-radius: 14px;
+            padding: 20px;
+        }
+
+        .detail-box:nth-child(even) {
+            background: var(--blush);
+        }
+
+        .detail-box h4 {
+            color: var(--dark-olive);
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .detail-box p,
+        .detail-box ul {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .detail-box ul {
+            padding-left: 20px;
+        }
+
+        .detail-box li {
+            margin-bottom: 7px;
+        }
+
+        .project-note {
+            background: var(--cream);
+            border-left: 4px solid var(--olive);
+            padding: 18px 22px;
+            border-radius: 0 12px 12px 0;
+            margin-top: 25px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
         /* EXPERIENCE */
 
         .experience {
@@ -483,7 +572,7 @@
             font-size: 13px;
         }
 
-        /* RESPONSIVE */
+        /* RESPONSIVE DESIGN */
 
         @media (max-width: 850px) {
 
@@ -536,6 +625,10 @@
 
             .hero-card {
                 min-width: 0;
+            }
+
+            .project-detail {
+                padding: 22px;
             }
         }
 
@@ -702,6 +795,8 @@
 
         <div class="project-grid">
 
+            <!-- PROJECT 1 -->
+
             <div class="project-card">
 
                 <span class="project-number">PROJECT 01</span>
@@ -709,20 +804,27 @@
                 <h3>Network Configuration Lab</h3>
 
                 <p>
-                    Designed and configured a simulated network
-                    using Cisco Packet Tracer, incorporating VLANs,
-                    routing, DHCP and access control to explore
-                    network segmentation and connectivity.
+                    Worked on a departmental network configuration
+                    project using a Layer 2 switch and four PCs.
+                    The work focused on creating VLANs, assigning
+                    switch ports and configuring IPv4 addresses
+                    for different departments.
                 </p>
 
                 <div class="project-tags">
-                    <span>Cisco</span>
                     <span>VLANs</span>
-                    <span>DHCP</span>
-                    <span>Routing</span>
+                    <span>Layer 2 Switching</span>
+                    <span>IPv4</span>
+                    <span>Switch CLI</span>
                 </div>
 
+                <a href="#network-lab-details" class="project-link">
+                    View project details &rarr;
+                </a>
+
             </div>
+
+            <!-- PROJECT 2 -->
 
             <div class="project-card">
 
@@ -745,6 +847,8 @@
 
             </div>
 
+            <!-- PROJECT 3 -->
+
             <div class="project-card">
 
                 <span class="project-number">PROJECT 03</span>
@@ -763,6 +867,144 @@
                     <span>Troubleshooting</span>
                     <span>Hardware & Software</span>
                 </div>
+
+            </div>
+
+        </div>
+
+        <!-- NETWORK CONFIGURATION LAB CASE STUDY -->
+
+        <div class="project-detail" id="network-lab-details">
+
+            <div class="project-detail-header">
+
+                <div>
+                    <p class="section-label">
+                        Featured project / Case study
+                    </p>
+
+                    <h3>Departmental VLAN Configuration</h3>
+
+                    <p>
+                        A university networking project focused on
+                        separating departmental devices into VLANs
+                        and configuring their network connections.
+                    </p>
+                </div>
+
+                <div class="project-tags">
+                    <span>Networking</span>
+                    <span>VLAN Configuration</span>
+                    <span>IPv4 Addressing</span>
+                </div>
+
+            </div>
+
+            <div class="project-detail-grid">
+
+                <!-- OBJECTIVE -->
+
+                <div class="detail-box">
+
+                    <h4>Project objective</h4>
+
+                    <p>
+                        Configure a small departmental network so that
+                        four PCs could be assigned to departmental
+                        VLANs, with structured IP addressing and
+                        controlled communication.
+                    </p>
+
+                </div>
+
+                <!-- NETWORK SETUP -->
+
+                <div class="detail-box">
+
+                    <h4>Network setup</h4>
+
+                    <ul>
+                        <li>One Layer 2 switch</li>
+                        <li>Four PCs connected using Ethernet cables</li>
+                        <li>Console access to the switch CLI using Tera Term</li>
+                        <li>Physical link lights checked during setup</li>
+                    </ul>
+
+                </div>
+
+                <!-- VLAN REQUIREMENTS -->
+
+                <div class="detail-box">
+
+                    <h4>VLAN requirements</h4>
+
+                    <ul>
+                        <li>VLAN 10 – Finance</li>
+                        <li>VLAN 20 – HR</li>
+                        <li>VLAN 30 – IT Support</li>
+                        <li>IT Support assignment was later changed from VLAN 30 to VLAN 40 after a configuration error.</li>
+                    </ul>
+
+                </div>
+
+                <!-- CONFIGURATION WORK -->
+
+                <div class="detail-box">
+
+                    <h4>Configuration work</h4>
+
+                    <ul>
+                        <li>Created and configured departmental VLANs.</li>
+                        <li>Assigned switch ports to the required VLANs.</li>
+                        <li>Reviewed switch interfaces and port assignments.</li>
+                        <li>Configured IPv4 settings on the PCs.</li>
+                    </ul>
+
+                </div>
+
+                <!-- CHALLENGE -->
+
+                <div class="detail-box">
+
+                    <h4>Challenge encountered</h4>
+
+                    <p>
+                        During the configuration process, an error occurred
+                        when assigning the IT Support department to VLAN 30.
+                        The team documented changing the VLAN assignment
+                        to VLAN 40 as part of troubleshooting.
+                    </p>
+
+                </div>
+
+                <!-- SKILLS -->
+
+                <div class="detail-box">
+
+                    <h4>Skills developed</h4>
+
+                    <ul>
+                        <li>Understanding VLAN-based network segmentation</li>
+                        <li>Switch port and interface configuration</li>
+                        <li>Basic IPv4 configuration</li>
+                        <li>Using a command-line interface</li>
+                        <li>Identifying and troubleshooting configuration errors</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="project-note">
+
+                <strong>Project documentation:</strong>
+
+                This was a collaborative university project. The report
+                available for this portfolio documents the physical setup,
+                switch configuration, port assignments and PC IPv4 settings.
+                Specific testing outcomes are not clearly recorded in the
+                available report, so they have not been stated as successful
+                results here.
 
             </div>
 
@@ -885,4 +1127,3 @@
 
 </body>
 </html>
-
