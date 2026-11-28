@@ -5,7 +5,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nqobile | IT Portfolio</title>
+
     <style>
+        :root {
+            --olive: #606B45;
+            --dark-olive: #414A32;
+            --sage: #DDE5D5;
+            --light-sage: #EEF2E9;
+            --pink: #EBC8C6;
+            --blush: #F8EEEC;
+            --cream: #FAF8F3;
+            --white: #FFFFFF;
+            --text: #34382F;
+            --muted: #73776C;
+        }
+
         * {
             margin: 0;
             padding: 0;
@@ -15,240 +29,594 @@
 
         body {
             font-family: Arial, sans-serif;
-            background: #0f172a;
-            color: #e2e8f0;
-            line-height: 1.6;
+            background: var(--cream);
+            color: var(--text);
+            line-height: 1.7;
         }
+
+        /* NAVIGATION */
 
         header {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 20px 8%;
-            background: #111827;
-            position: sticky;
-            top: 0;
+            padding: 22px 8%;
+            background: var(--cream);
+            border-bottom: 1px solid #E6E4DC;
         }
 
         .logo {
-            color: #f9a8d4;
-            font-size: 22px;
+            font-size: 24px;
             font-weight: bold;
+            color: var(--olive);
+            letter-spacing: 1px;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
         }
 
         nav a {
-            color: white;
             text-decoration: none;
-            margin-left: 20px;
+            color: var(--text);
+            font-size: 14px;
         }
 
         nav a:hover {
-            color: #f9a8d4;
+            color: var(--olive);
         }
+
+        /* HERO SECTION */
 
         .hero {
-            min-height: 85vh;
+            padding: 100px 8%;
             display: flex;
-            flex-direction: column;
-            justify-content: center;
-            padding: 80px 8%;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+            min-height: 80vh;
         }
 
-        .hero h1 {
-            font-size: clamp(40px, 7vw, 75px);
+        .hero-content {
+            max-width: 720px;
+        }
+
+        .eyebrow {
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--olive);
+            font-size: 13px;
+            font-weight: bold;
             margin-bottom: 20px;
         }
 
+        .hero h1 {
+            font-size: clamp(45px, 7vw, 80px);
+            line-height: 1.15;
+            color: var(--dark-olive);
+            margin-bottom: 25px;
+        }
+
         .hero h1 span {
-            color: #f9a8d4;
+            color: #B77D7B;
         }
 
         .hero p {
-            max-width: 650px;
-            color: #cbd5e1;
-            font-size: 18px;
+            color: var(--muted);
+            max-width: 600px;
+            font-size: 17px;
         }
 
-        .tag {
-            color: #f9a8d4;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            margin-bottom: 15px;
-        }
-
-        .button {
-            display: inline-block;
-            margin-top: 25px;
-            padding: 12px 25px;
-            background: #f9a8d4;
-            color: #0f172a;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: bold;
-            width: fit-content;
-        }
-
-        section {
-            padding: 80px 8%;
-        }
-
-        section h2 {
-            font-size: 35px;
-            margin-bottom: 25px;
-            color: #f9a8d4;
-        }
-
-        .about p {
-            max-width: 850px;
-            color: #cbd5e1;
-        }
-
-        .skills {
+        .buttons {
             display: flex;
             flex-wrap: wrap;
             gap: 15px;
-            margin-top: 25px;
+            margin-top: 30px;
+        }
+
+        .button {
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .primary {
+            background: var(--olive);
+            color: var(--white);
+        }
+
+        .primary:hover {
+            background: var(--dark-olive);
+        }
+
+        .secondary {
+            border: 1px solid var(--olive);
+            color: var(--olive);
+        }
+
+        .secondary:hover {
+            background: var(--sage);
+        }
+
+        /* DECORATIVE HERO CARD */
+
+        .hero-card {
+            background: var(--sage);
+            width: 290px;
+            min-width: 250px;
+            padding: 40px 30px;
+            border-radius: 150px 150px 25px 25px;
+            text-align: center;
+        }
+
+        .hero-card .symbol {
+            font-size: 65px;
+            margin-bottom: 15px;
+        }
+
+        .hero-card h3 {
+            color: var(--dark-olive);
+            margin-bottom: 10px;
+        }
+
+        .hero-card p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* GENERAL SECTIONS */
+
+        section {
+            padding: 85px 8%;
+        }
+
+        .section-label {
+            color: #B77D7B;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        section h2 {
+            font-size: 38px;
+            color: var(--dark-olive);
+            margin-bottom: 25px;
+        }
+
+        /* ABOUT */
+
+        .about {
+            background: var(--light-sage);
+        }
+
+        .about-content {
+            max-width: 850px;
+        }
+
+        .about-content p {
+            color: var(--muted);
+            margin-bottom: 15px;
+        }
+
+        /* SKILLS */
+
+        .skills {
+            background: var(--cream);
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 30px;
         }
 
         .skill {
-            background: #1e293b;
-            border: 1px solid #334155;
-            padding: 12px 20px;
+            background: var(--white);
+            border: 1px solid #D7DFCF;
+            padding: 12px 22px;
             border-radius: 30px;
+            color: var(--dark-olive);
+            font-size: 14px;
         }
 
+        .skill:nth-child(even) {
+            background: var(--blush);
+            border-color: #E9D1CE;
+        }
+
+        /* PROJECTS */
+
         .projects {
+            background: var(--blush);
+        }
+
+        .project-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
             gap: 25px;
         }
 
-        .project {
-            background: #1e293b;
-            padding: 25px;
-            border-radius: 15px;
-            border: 1px solid #334155;
+        .project-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 18px;
+            border: 1px solid #E9DAD6;
+            transition: transform 0.3s;
         }
 
-        .project h3 {
-            color: #f9a8d4;
-            margin-bottom: 12px;
+        .project-card:hover {
+            transform: translateY(-5px);
         }
 
-        .project p {
-            color: #cbd5e1;
+        .project-number {
+            color: #B77D7B;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
         }
 
-        .contact p {
-            margin-bottom: 10px;
+        .project-card h3 {
+            color: var(--dark-olive);
+            margin: 15px 0;
+            font-size: 21px;
         }
+
+        .project-card p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 20px;
+        }
+
+        .project-tags span {
+            background: var(--light-sage);
+            color: var(--olive);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        /* EXPERIENCE */
+
+        .experience {
+            background: var(--light-sage);
+        }
+
+        .experience-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 18px;
+            max-width: 850px;
+            border-left: 5px solid var(--olive);
+        }
+
+        .experience-card h3 {
+            color: var(--dark-olive);
+            margin-bottom: 8px;
+        }
+
+        .experience-card p {
+            color: var(--muted);
+        }
+
+        /* CONTACT */
+
+        .contact {
+            background: var(--cream);
+            text-align: center;
+        }
+
+        .contact-content {
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .contact-content p {
+            color: var(--muted);
+        }
+
+        .contact-links {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        /* FOOTER */
 
         footer {
             text-align: center;
             padding: 25px;
-            background: #111827;
-            color: #94a3b8;
+            background: var(--dark-olive);
+            color: var(--white);
+            font-size: 13px;
         }
 
-        @media (max-width: 700px) {
+        /* MOBILE */
+
+        @media (max-width: 800px) {
+
             header {
                 flex-direction: column;
                 gap: 15px;
             }
 
-            nav a {
-                margin: 0 8px;
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero {
+                flex-direction: column;
+                align-items: flex-start;
+                padding-top: 70px;
+            }
+
+            .hero-card {
+                width: 100%;
+                max-width: 350px;
+                align-self: center;
+            }
+
+            section {
+                padding: 65px 7%;
             }
         }
+
     </style>
 </head>
+
 <body>
 
     <header>
         <div class="logo">Nqobile.</div>
+
         <nav>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
 
+    <!-- HERO -->
+
     <section class="hero">
-        <p class="tag">IT Graduate | Aspiring IT Professional</p>
-        <h1>Hello, I'm <span>Nqobile.</span></h1>
-        <p>
-            An Information and Communication Technology graduate
-            passionate about technology, networking, IT support
-            and cybersecurity. Welcome to my digital portfolio.
-        </p>
-        <a href="#projects" class="button">Explore My Work</a>
+
+        <div class="hero-content">
+            <p class="eyebrow">Information & Communication Technology</p>
+
+            <h1>Hello, I'm <span>Nqobile.</span></h1>
+
+            <p>
+                An IT graduate passionate about technology,
+                networking, IT support and cybersecurity.
+                I'm building my skills, exploring new technologies
+                and turning curiosity into practical experience.
+            </p>
+
+            <div class="buttons">
+                <a href="#projects" class="button primary">
+                    Explore My Projects
+                </a>
+
+                <a href="#contact" class="button secondary">
+                    Let's Connect
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-card">
+            <div class="symbol">✿</div>
+            <h3>Growing in Tech</h3>
+            <p>
+                Learning. Troubleshooting.
+                Creating. Improving.
+            </p>
+        </div>
+
     </section>
+
+    <!-- ABOUT -->
 
     <section class="about" id="about">
-        <h2>About Me</h2>
-        <p>
-            I am an Information and Communication Technology graduate
-            with practical experience gained through in-service training
-            in an IT environment. I enjoy troubleshooting technical
-            problems, learning new technologies and developing my
-            technical skills. My interests include networking,
-            IT support and cybersecurity, and I am continuously
-            working towards growing into a skilled IT professional.
-        </p>
+
+        <div class="about-content">
+            <p class="section-label">A little about me</p>
+            <h2>About Me</h2>
+
+            <p>
+                I am an Information and Communication Technology
+                graduate with practical experience gained through
+                in-service training in an IT environment.
+            </p>
+
+            <p>
+                My journey in IT has allowed me to explore computer
+                troubleshooting, network support, software upgrades
+                and different aspects of technical support.
+                I enjoy solving problems, learning how systems work
+                and finding opportunities to expand my knowledge.
+            </p>
+
+            <p>
+                I am particularly interested in networking and
+                cybersecurity, and I am working towards building
+                a strong foundation in these areas as I grow
+                in my career.
+            </p>
+        </div>
+
     </section>
 
-    <section id="skills">
+    <!-- SKILLS -->
+
+    <section class="skills" id="skills">
+
+        <p class="section-label">What I work with</p>
         <h2>Technical Skills</h2>
-        <div class="skills">
+
+        <div class="skill-list">
             <div class="skill">Networking</div>
             <div class="skill">IT Support</div>
             <div class="skill">Troubleshooting</div>
             <div class="skill">Cisco Packet Tracer</div>
+            <div class="skill">VLAN Configuration</div>
+            <div class="skill">DHCP</div>
             <div class="skill">Microsoft Office</div>
             <div class="skill">HTML & CSS</div>
             <div class="skill">React</div>
             <div class="skill">Firebase</div>
+            <div class="skill">GitHub</div>
         </div>
+
     </section>
 
-    <section id="projects">
-        <h2>My Projects</h2>
-        <div class="projects">
+    <!-- PROJECTS -->
 
-            <div class="project">
+    <section class="projects" id="projects">
+
+        <p class="section-label">Things I've worked on</p>
+        <h2>Featured Projects</h2>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <span class="project-number">PROJECT 01</span>
+
                 <h3>Network Configuration Lab</h3>
+
                 <p>
-                    Designed and configured a simulated network using
-                    Cisco Packet Tracer, incorporating VLANs, routing,
-                    DHCP and access control.
+                    Designed and configured a simulated network
+                    using Cisco Packet Tracer, incorporating VLANs,
+                    routing, DHCP and access control to explore
+                    network segmentation and connectivity.
                 </p>
+
+                <div class="project-tags">
+                    <span>Cisco</span>
+                    <span>VLANs</span>
+                    <span>DHCP</span>
+                    <span>Routing</span>
+                </div>
             </div>
 
-            <div class="project">
+            <div class="project-card">
+                <span class="project-number">PROJECT 02</span>
+
                 <h3>Campus Food Ordering System</h3>
+
                 <p>
-                    Developed a web-based food ordering system using
-                    React and Firebase to help students order food
-                    and improve the campus food ordering experience.
+                    Developed a web-based food ordering system
+                    designed to improve the campus food ordering
+                    experience through online orders, order numbers
+                    and order status management.
                 </p>
+
+                <div class="project-tags">
+                    <span>React</span>
+                    <span>Firebase</span>
+                    <span>JavaScript</span>
+                </div>
             </div>
 
-            <div class="project">
+            <div class="project-card">
+                <span class="project-number">PROJECT 03</span>
+
                 <h3>IT Support & Troubleshooting</h3>
+
                 <p>
-                    Gained practical exposure to computer troubleshooting,
-                    software upgrades, connectivity support and
-                    workplace IT support during in-service training.
+                    Gained practical exposure to computer
+                    troubleshooting, software upgrades,
+                    connectivity support and workplace
+                    IT support during in-service training.
                 </p>
+
+                <div class="project-tags">
+                    <span>IT Support</span>
+                    <span>Troubleshooting</span>
+                    <span>Hardware & Software</span>
+                </div>
             </div>
 
         </div>
+
     </section>
+
+    <!-- EXPERIENCE -->
+
+    <section class="experience" id="experience">
+
+        <p class="section-label">My professional journey</p>
+        <h2>Experience</h2>
+
+        <div class="experience-card">
+
+            <h3>IT In-Service Training</h3>
+
+            <p>
+                Gained hands-on experience in an IT workplace
+                through technical support, computer maintenance,
+                software upgrades, connectivity troubleshooting
+                and assisting users with IT-related challenges.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
 
     <section class="contact" id="contact">
-        <h2>Contact Me</h2>
-        <p>Let's connect and grow in the world of technology.</p>
-        <p>Email: Add your professional email here</p>
-        <p>GitHub: Add your GitHub profile link here</p>
+
+        <div class="contact-content">
+
+            <p class="section-label">Let's connect</p>
+            <h2>Get in Touch</h2>
+
+            <p>
+                I'm always open to opportunities to learn,
+                collaborate, grow and connect with people
+                in the technology industry.
+            </p>
+
+            <div class="contact-links">
+
+                <a href="mailto:YOUR_EMAIL_HERE"
+                   class="button primary">
+                    Email Me
+                </a>
+
+                <a href="https://github.com/Nqobile20045"
+                   target="_blank"
+                   class="button secondary">
+                    GitHub
+                </a>
+
+            </div>
+
+        </div>
+
     </section>
+
+    <footer>
+        <p>&copy; 2026 Nqobile | Designed with intention.</p>
+    </footer>
+
+</body>
+</html>
