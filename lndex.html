@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nqobile | IT Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: #111827;
+            position: sticky;
+            top: 0;
+        }
+
+        .logo {
+            color: #f9a8d4;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #f9a8d4;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 80px 8%;
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 7vw, 75px);
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #f9a8d4;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #cbd5e1;
+            font-size: 18px;
+        }
+
+        .tag {
+            color: #f9a8d4;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background: #f9a8d4;
+            color: #0f172a;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            width: fit-content;
+        }
+
+        section {
+            padding: 80px 8%;
+        }
+
+        section h2 {
+            font-size: 35px;
+            margin-bottom: 25px;
+            color: #f9a8d4;
+        }
+
+        .about p {
+            max-width: 850px;
+            color: #cbd5e1;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .skill {
+            background: #1e293b;
+            border: 1px solid #334155;
+            padding: 12px 20px;
+            border-radius: 30px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .project {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid #334155;
+        }
+
+        .project h3 {
+            color: #f9a8d4;
+            margin-bottom: 12px;
+        }
+
+        .project p {
+            color: #cbd5e1;
+        }
+
+        .contact p {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #111827;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Nqobile.</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <p class="tag">IT Graduate | Aspiring IT Professional</p>
+        <h1>Hello, I'm <span>Nqobile.</span></h1>
+        <p>
+            An Information and Communication Technology graduate
+            passionate about technology, networking, IT support
+            and cybersecurity. Welcome to my digital portfolio.
+        </p>
+        <a href="#projects" class="button">Explore My Work</a>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Me</h2>
+        <p>
+            I am an Information and Communication Technology graduate
+            with practical experience gained through in-service training
+            in an IT environment. I enjoy troubleshooting technical
+            problems, learning new technologies and developing my
+            technical skills. My interests include networking,
+            IT support and cybersecurity, and I am continuously
+            working towards growing into a skilled IT professional.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skills">
+            <div class="skill">Networking</div>
+            <div class="skill">IT Support</div>
+            <div class="skill">Troubleshooting</div>
+            <div class="skill">Cisco Packet Tracer</div>
+            <div class="skill">Microsoft Office</div>
+            <div class="skill">HTML & CSS</div>
+            <div class="skill">React</div>
+            <div class="skill">Firebase</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="projects">
+
+            <div class="project">
+                <h3>Network Configuration Lab</h3>
+                <p>
+                    Designed and configured a simulated network using
+                    Cisco Packet Tracer, incorporating VLANs, routing,
+                    DHCP and access control.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Campus Food Ordering System</h3>
+                <p>
+                    Developed a web-based food ordering system using
+                    React and Firebase to help students order food
+                    and improve the campus food ordering experience.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>IT Support & Troubleshooting</h3>
+                <p>
+                    Gained practical exposure to computer troubleshooting,
+                    software upgrades, connectivity support and
+                    workplace IT support during in-service training.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+        <p>Let's connect and grow in the world of technology.</p>
+        <p>Email: Add your professional email here</p>
+        <p>GitHub: Add your GitHub profile link here</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Nqobile | IT Portfolio</p>
+    </footer>
+
+</body>
+</html>
