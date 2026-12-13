@@ -1,361 +1,1130 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nqobile Seme | IT Graduate Portfolio</title>
-<style>
-:root {
-  --olive: #68734b;
-  --sage: #e5eadc;
-  --sage-dark: #aebc9c;
-  --pink: #f3dce2;
-  --cream: #faf9f5;
-  --text: #30352b;
-  --muted: #73786d;
-  --white: #ffffff;
-}
-* { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
-body {
-  font-family: Arial, sans-serif;
-  background: var(--cream);
-  color: var(--text);
-  line-height: 1.7;
-}
-header {
-  background: rgba(250,249,245,.96);
-  padding: 18px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  border-bottom: 1px solid #e9e9df;
-}
-.logo { color: var(--olive); font-weight: bold; font-size: 22px; }
-nav { display: flex; gap: 18px; flex-wrap: wrap; }
-nav a { text-decoration: none; color: var(--text); font-size: 13px; }
-nav a:hover { color: var(--olive); }
-section { padding: 75px 9%; }
-.hero {
-  min-height: 490px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 40px;
-  background: linear-gradient(120deg, var(--sage), #f8eeee);
-}
-.hero-content { max-width: 650px; }
-.eyebrow { color: var(--olive); font-weight: bold; letter-spacing: 2px; font-size: 12px; }
-h1 { font-size: clamp(38px, 6vw, 65px); line-height: 1.15; margin: 15px 0; }
-h2 { color: var(--olive); font-size: 30px; margin-bottom: 20px; }
-h3 { color: var(--olive); margin-bottom: 10px; }
-p { color: var(--muted); margin-bottom: 14px; }
-.hero-tags { display: flex; flex-wrap: wrap; gap: 9px; margin: 24px 0; }
-.tag {
-  background: var(--white);
-  color: var(--olive);
-  padding: 7px 15px;
-  border-radius: 20px;
-  font-size: 12px;
-}
-.monogram {
-  width: 230px;
-  height: 230px;
-  border-radius: 50%;
-  background: var(--olive);
-  color: white;
-  display: grid;
-  place-items: center;
-  font-size: 65px;
-  font-weight: bold;
-  flex-shrink: 0;
-  border: 12px solid #ffffff80;
-}
-.button {
-  display: inline-block;
-  background: var(--olive);
-  color: white;
-  text-decoration: none;
-  padding: 12px 23px;
-  border-radius: 25px;
-  margin: 8px 8px 0 0;
-  font-size: 13px;
-}
-.button:hover { background: #4f5a38; }
-.button.secondary { background: var(--pink); color: var(--text); }
-.light { background: var(--white); }
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 20px;
-}
-.card {
-  background: var(--white);
-  border: 1px solid #e9e9df;
-  padding: 25px;
-  border-radius: 15px;
-  box-shadow: 0 5px 18px #30352b08;
-}
-.card p { font-size: 14px; }
-.skill-list { display: flex; flex-wrap: wrap; gap: 10px; }
-.skill {
-  background: var(--sage);
-  color: var(--olive);
-  border-radius: 8px;
-  padding: 9px 14px;
-  font-size: 13px;
-}
-.project-number { color: #b18b95; font-weight: bold; font-size: 12px; letter-spacing: 2px; }
-.project-detail {
-  background: #f7f6f0;
-  border-left: 4px solid var(--sage-dark);
-  padding: 30px;
-  border-radius: 10px;
-  margin-top: 25px;
-}
-.project-detail ul { padding-left: 20px; color: var(--muted); margin: 10px 0 20px; }
-.project-detail li { margin-bottom: 7px; }
-.project-detail p { margin-bottom: 12px; }
-.project-detail h3 { margin-top: 20px; }
-.experience-item { border-left: 3px solid var(--sage-dark); padding: 5px 0 5px 22px; margin-bottom: 25px; }
-footer {
-  text-align: center;
-  background: var(--olive);
-  color: white;
-  padding: 25px;
-  font-size: 13px;
-}
-footer p { color: #f0f0e8; margin: 0; }
-@media(max-width: 700px) {
-  header { justify-content: center; }
-  nav { justify-content: center; }
-  .hero { flex-direction: column-reverse; text-align: center; padding-top: 55px; }
-  .hero-tags { justify-content: center; }
-  .monogram { width: 170px; height: 170px; font-size: 48px; }
-  section { padding: 55px 7%; }
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nqobile Seme | IT Portfolio</title>
+
+    <style>
+        :root {
+            --olive: #606B45;
+            --dark-olive: #414A32;
+            --sage: #DDE5D5;
+            --light-sage: #EEF2E9;
+            --pink: #EBC8C6;
+            --blush: #F8EEEC;
+            --cream: #FAF8F3;
+            --white: #FFFFFF;
+            --text: #34382F;
+            --muted: #73776C;
+            --border: #E5E6DC;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: var(--cream);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        /* NAVIGATION */
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            background: var(--cream);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--olive);
+            letter-spacing: 1px;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text);
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #B77D7B;
+        }
+
+        /* HERO */
+
+        .hero {
+            padding: 100px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 60px;
+            min-height: 85vh;
+        }
+
+        .hero-content {
+            max-width: 700px;
+        }
+
+        .eyebrow {
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--olive);
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(45px, 7vw, 82px);
+            line-height: 1.12;
+            color: var(--dark-olive);
+            margin-bottom: 25px;
+            letter-spacing: -2px;
+        }
+
+        .hero h1 span {
+            color: #B77D7B;
+        }
+
+        .hero-description {
+            color: var(--muted);
+            max-width: 600px;
+            font-size: 17px;
+        }
+
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .button {
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 14px;
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .primary {
+            background: var(--olive);
+            color: var(--white);
+        }
+
+        .primary:hover {
+            background: var(--dark-olive);
+            transform: translateY(-2px);
+        }
+
+        .secondary {
+            border: 1px solid var(--olive);
+            color: var(--olive);
+        }
+
+        .secondary:hover {
+            background: var(--sage);
+            transform: translateY(-2px);
+        }
+
+        /* INTRODUCTION CARD */
+
+        .hero-card {
+            background: var(--sage);
+            width: 330px;
+            min-width: 290px;
+            padding: 30px;
+            border-radius: 24px;
+            position: relative;
+            box-shadow: 0 15px 35px rgba(65, 74, 50, 0.08);
+        }
+
+        .card-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 11px;
+            letter-spacing: 2px;
+            color: var(--olive);
+            font-weight: bold;
+        }
+
+        .card-top .flower {
+            color: #B77D7B;
+            font-size: 22px;
+        }
+
+        .monogram {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            background: var(--blush);
+            color: var(--olive);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            font-weight: bold;
+            margin: 40px auto 25px;
+            border: 8px solid rgba(255, 255, 255, 0.6);
+        }
+
+        .card-info {
+            text-align: center;
+        }
+
+        .card-info h3 {
+            color: var(--dark-olive);
+            font-size: 23px;
+        }
+
+        .card-info p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .card-divider {
+            height: 1px;
+            background: rgba(96, 107, 69, 0.25);
+            margin: 25px 0;
+        }
+
+        .card-bottom {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .card-bottom span {
+            font-size: 10px;
+            letter-spacing: 1px;
+            background: rgba(255, 255, 255, 0.65);
+            padding: 7px 10px;
+            border-radius: 20px;
+            color: var(--dark-olive);
+        }
+
+        /* GENERAL SECTIONS */
+
+        section {
+            padding: 85px 8%;
+        }
+
+        .section-label {
+            color: #B77D7B;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        section h2 {
+            font-size: 38px;
+            color: var(--dark-olive);
+            margin-bottom: 25px;
+            letter-spacing: -1px;
+        }
+
+        /* ABOUT */
+
+        .about {
+            background: var(--light-sage);
+        }
+
+        .about-content {
+            max-width: 900px;
+        }
+
+        .about-content p {
+            color: var(--muted);
+            margin-bottom: 17px;
+        }
+
+        .about-highlight {
+            background: var(--white);
+            border-left: 4px solid #B77D7B;
+            padding: 20px 25px;
+            border-radius: 0 12px 12px 0;
+            margin-top: 30px;
+            color: var(--dark-olive);
+        }
+
+        /* SKILLS */
+
+        .skills {
+            background: var(--cream);
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .skill {
+            background: var(--white);
+            border: 1px solid #D7DFCF;
+            padding: 12px 22px;
+            border-radius: 30px;
+            color: var(--dark-olive);
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            background: var(--sage);
+            transform: translateY(-2px);
+        }
+
+        .skill:nth-child(even) {
+            background: var(--blush);
+            border-color: #E9D1CE;
+        }
+
+        /* PROJECTS */
+
+        .projects {
+            background: var(--blush);
+        }
+
+        .project-intro {
+            color: var(--muted);
+            max-width: 750px;
+            margin-bottom: 35px;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 18px;
+            border: 1px solid #E9DAD6;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(65, 74, 50, 0.08);
+        }
+
+        .project-number {
+            color: #B77D7B;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .project-card h3 {
+            color: var(--dark-olive);
+            margin: 15px 0;
+            font-size: 21px;
+        }
+
+        .project-card p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 20px;
+        }
+
+        .project-tags span {
+            background: var(--light-sage);
+            color: var(--olive);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .project-link {
+            display: inline-block;
+            margin-top: 22px;
+            color: var(--olive);
+            font-weight: bold;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .project-link:hover {
+            color: #B77D7B;
+        }
+
+        /* FEATURED PROJECT CASE STUDY */
+
+        .project-detail {
+            margin-top: 45px;
+            background: var(--white);
+            border: 1px solid #E9DAD6;
+            border-radius: 22px;
+            padding: 35px;
+            box-shadow: 0 12px 30px rgba(65, 74, 50, 0.05);
+        }
+
+        .project-detail-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 25px;
+        }
+
+        .project-detail h3 {
+            color: var(--dark-olive);
+            font-size: 27px;
+            margin: 8px 0;
+        }
+
+        .project-detail p {
+            color: var(--muted);
+            margin-bottom: 14px;
+        }
+
+        .project-detail-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+            margin-top: 25px;
+        }
+
+        .detail-box {
+            background: var(--light-sage);
+            border-radius: 14px;
+            padding: 20px;
+        }
+
+        .detail-box:nth-child(even) {
+            background: var(--blush);
+        }
+
+        .detail-box h4 {
+            color: var(--dark-olive);
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .detail-box p,
+        .detail-box ul {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .detail-box ul {
+            padding-left: 20px;
+        }
+
+        .detail-box li {
+            margin-bottom: 7px;
+        }
+
+        .project-note {
+            background: var(--cream);
+            border-left: 4px solid var(--olive);
+            padding: 18px 22px;
+            border-radius: 0 12px 12px 0;
+            margin-top: 25px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* EXPERIENCE */
+
+        .experience {
+            background: var(--light-sage);
+        }
+
+        .experience-card {
+            background: var(--white);
+            padding: 35px;
+            border-radius: 18px;
+            max-width: 900px;
+            border-left: 5px solid var(--olive);
+        }
+
+        .experience-card h3 {
+            color: var(--dark-olive);
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+
+        .experience-card .role {
+            color: #B77D7B;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .experience-card p {
+            color: var(--muted);
+            margin-bottom: 15px;
+        }
+
+        .experience-card ul {
+            padding-left: 22px;
+            color: var(--muted);
+        }
+
+        .experience-card li {
+            margin-bottom: 8px;
+        }
+
+        /* CERTIFICATIONS */
+
+        .certifications {
+            background: var(--cream);
+        }
+
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .cert-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 25px;
+        }
+
+        .cert-card .cert-icon {
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .cert-card h3 {
+            color: var(--dark-olive);
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .cert-card p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* CONTACT */
+
+        .contact {
+            background: var(--blush);
+            text-align: center;
+        }
+
+        .contact-content {
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .contact-content p {
+            color: var(--muted);
+        }
+
+        .contact-links {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: var(--dark-olive);
+            color: var(--white);
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 850px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero {
+                flex-direction: column;
+                align-items: flex-start;
+                padding-top: 70px;
+            }
+
+            .hero-card {
+                width: 100%;
+                max-width: 380px;
+                align-self: center;
+            }
+
+            section {
+                padding: 65px 7%;
+            }
+        }
+
+        @media (max-width: 480px) {
+
+            .hero h1 {
+                font-size: 46px;
+            }
+
+            section h2 {
+                font-size: 31px;
+            }
+
+            .buttons {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .button {
+                text-align: center;
+            }
+
+            .hero-card {
+                min-width: 0;
+            }
+
+            .project-detail {
+                padding: 22px;
+            }
+        }
+
+    </style>
 </head>
+
 <body>
 
-<header>
-  <div class="logo">NS.</div>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#experience">Experience</a>
-    <a href="#certifications">Certifications</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+    <!-- NAVIGATION -->
 
-<section class="hero">
-  <div class="hero-content">
-    <div class="eyebrow">WELCOME TO MY PORTFOLIO</div>
-    <h1>Hello, I'm<br>Nqobile.</h1>
-    <h3>IT Graduate</h3>
-    <p>Passionate about technology, networking, IT support and finding practical solutions to technical challenges.</p>
-    <div class="hero-tags">
-      <span class="tag">Networking</span>
-      <span class="tag">IT Support</span>
-      <span class="tag">Cybersecurity</span>
-    </div>
-    <a class="button" href="#projects">Explore My Work</a>
-    <a class="button secondary" href="#contact">Get In Touch</a>
-  </div>
-  <div class="monogram">NS</div>
-</section>
+    <header>
+        <div class="logo">Nqobile.</div>
 
-<section id="about">
-  <div class="eyebrow">GET TO KNOW ME</div>
-  <h2>About Me</h2>
-  <p>I am an Information and Communication Technology graduate from Mangosuthu University of Technology. I have a strong interest in networking, IT support and cybersecurity, and enjoy applying technical knowledge to practical challenges.</p>
-  <p>Through academic projects and workplace experience, I have developed skills in troubleshooting, computer support, network configuration and working with technology to solve problems.</p>
-</section>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-<section id="skills" class="light">
-  <div class="eyebrow">WHAT I BRING</div>
-  <h2>Technical Skills</h2>
-  <div class="skill-list">
-    <span class="skill">Computer Troubleshooting</span>
-    <span class="skill">Network Configuration</span>
-    <span class="skill">Cisco Packet Tracer</span>
-    <span class="skill">IP Addressing</span>
-    <span class="skill">VLAN Configuration</span>
-    <span class="skill">IT Help Desk Support</span>
-    <span class="skill">React</span>
-    <span class="skill">CSS</span>
-    <span class="skill">Firebase</span>
-    <span class="skill">React Router</span>
-    <span class="skill">Microsoft Office</span>
-    <span class="skill">Problem Solving</span>
-    <span class="skill">Communication</span>
-    <span class="skill">Teamwork</span>
-  </div>
-</section>
+    <!-- HERO SECTION -->
 
-<section id="projects">
-  <div class="eyebrow">MY WORK</div>
-  <h2>Featured Projects</h2>
-  <div class="grid">
+    <section class="hero">
 
-    <div class="card">
-      <div class="project-number">PROJECT 01</div>
-      <h3>Departmental VLAN Configuration</h3>
-      <p>A networking project involving the setup of departmental VLANs, switch port assignments and manual IPv4 configuration using Cisco networking concepts.</p>
-      <a class="button" href="#network-lab-details">View Project Details</a>
-    </div>
+        <div class="hero-content">
 
-    <div class="card">
-      <div class="project-number">PROJECT 02</div>
-      <h3>Campus Food Ordering System</h3>
-      <p>A web-based food ordering application designed to support students, vendors and administrators through separate user roles.</p>
-      <a class="button" href="#food-system-details">View Project Details</a>
-      <a class="button secondary" href="https://campus-food-ordering-system.web.app" target="_blank" rel="noopener noreferrer">Live Website</a>
-    </div>
+            <p class="eyebrow">
+                Information & Communication Technology
+            </p>
 
-    <div class="card">
-      <div class="project-number">PROJECT 03</div>
-      <h3>IT Support & Troubleshooting</h3>
-      <p>Practical workplace experience providing technical assistance, troubleshooting computer issues and supporting users in a hospital environment.</p>
-      <a class="button" href="#experience">View Experience</a>
-    </div>
+            <h1>Hello, I'm <span>Nqobile.</span></h1>
 
-  </div>
+            <p class="hero-description">
+                An IT graduate passionate about technology,
+                networking, IT support and cybersecurity.
+                I'm building my skills, exploring new technologies
+                and turning curiosity into practical experience.
+            </p>
 
-  <div class="project-detail" id="network-lab-details">
-    <div class="project-number">PROJECT 01 — NETWORKING</div>
-    <h2>Departmental VLAN Configuration</h2>
-    <p><strong>Project type:</strong> University group project</p>
-    <h3>Project Overview</h3>
-    <p>This project involved configuring a small departmental network using a Layer 2 switch and four computers. The aim was to organise devices into separate virtual local area networks (VLANs) and configure their IPv4 network settings.</p>
+            <div class="buttons">
 
-    <h3>Network Setup</h3>
-    <ul>
-      <li>One Layer 2 switch.</li>
-      <li>Four connected computers.</li>
-      <li>VLAN 10 – Finance.</li>
-      <li>VLAN 20 – HR.</li>
-      <li>VLAN 30 – IT Support, later changed to VLAN 40 during troubleshooting.</li>
-    </ul>
+                <a href="#projects" class="button primary">
+                    Explore My Projects
+                </a>
 
-    <h3>Work Performed</h3>
-    <ul>
-      <li>Created and configured departmental VLANs.</li>
-      <li>Assigned switch ports to the relevant VLANs.</li>
-      <li>Connected computers to the switch.</li>
-      <li>Configured IPv4 addresses manually on the computers.</li>
-      <li>Worked through a VLAN configuration issue and adjusted the VLAN number.</li>
-    </ul>
+                <a href="#contact" class="button secondary">
+                    Let's Connect
+                </a>
 
-    <h3>Skills Developed</h3>
-    <p>VLAN concepts, switch configuration, IPv4 addressing, basic network setup, troubleshooting and teamwork.</p>
-    <p><em>The project documentation records the configuration activities. Detailed test results were not included in the available report.</em></p>
-  </div>
+            </div>
 
-  <div class="project-detail" id="food-system-details">
-    <div class="project-number">PROJECT 02 — WEB DEVELOPMENT</div>
-    <h2>Campus Food Ordering System</h2>
-    <p><strong>Project type:</strong> University project</p>
+        </div>
 
-    <h3>Project Overview</h3>
-    <p>The Campus Food Ordering System is a web-based application developed to make food ordering more convenient within a campus environment. It provides different interfaces and access levels for students, food vendors and administrators.</p>
+        <!-- INTRODUCTION CARD -->
 
-    <h3>Problem Statement</h3>
-    <p>Students may experience inconvenience when ordering food on campus, while vendors need a practical way to manage orders. The system was developed to provide a centralised platform for managing the food ordering process.</p>
+        <div class="hero-card">
 
-    <h3>Project Objectives</h3>
-    <ul>
-      <li>Provide students with an online platform to browse available food.</li>
-      <li>Allow students to add items to a cart and place orders.</li>
-      <li>Provide vendors with access to incoming orders and order management.</li>
-      <li>Provide administrators with system management access.</li>
-      <li>Use authentication to support separate user roles.</li>
-    </ul>
+            <div class="card-top">
+                <span>PORTFOLIO / 2026</span>
+                <span class="flower">✿</span>
+            </div>
 
-    <h3>Technologies Used</h3>
-    <ul>
-      <li><strong>React:</strong> Building the user interface.</li>
-      <li><strong>CSS:</strong> Styling and page layout.</li>
-      <li><strong>React Router:</strong> Managing navigation between application pages.</li>
-      <li><strong>Firebase Authentication:</strong> Supporting user login.</li>
-      <li><strong>Cloud Firestore:</strong> Storing and managing application data.</li>
-      <li><strong>Firebase Hosting:</strong> Publishing the live application.</li>
-    </ul>
+            <div class="monogram">
+                NS
+            </div>
 
-    <h3>Key Features</h3>
-    <ul>
-      <li>Separate student, vendor and administrator roles.</li>
-      <li>User login and role-based access.</li>
-      <li>Food menu browsing and shopping cart functionality.</li>
-      <li>Online order placement and order number generation.</li>
-      <li>Vendor order management and order status updates.</li>
-      <li>Order tracking for students.</li>
-    </ul>
+            <div class="card-info">
+                <h3>Nqobile Seme</h3>
+                <p>IT Graduate</p>
+            </div>
 
-    <h3>My Technical Contributions</h3>
-    <p>Through this project, I gained practical experience working with a React application, implementing user-facing functionality, connecting application features to Firebase services and organising navigation between different parts of the system.</p>
+            <div class="card-divider"></div>
 
-    <h3>Skills Developed</h3>
-    <p>React development, CSS styling, application navigation, Firebase integration, authentication concepts, database interaction, problem-solving and teamwork.</p>
+            <div class="card-bottom">
+                <span>NETWORKING</span>
+                <span>IT SUPPORT</span>
+                <span>CYBERSECURITY</span>
+            </div>
 
-    <h3>Live Demonstration</h3>
-    <p>The application is hosted online and can be accessed through the link below.</p>
-    <a class="button" href="https://campus-food-ordering-system.web.app" target="_blank" rel="noopener noreferrer">Visit Live Application</a>
-  </div>
-</section>
+        </div>
 
-<section id="experience" class="light">
-  <div class="eyebrow">WORKPLACE LEARNING</div>
-  <h2>IT Support Experience</h2>
-  <div class="experience-item">
-    <h3>IT Support / Informatics Workplace Experience</h3>
-    <p>Hospital Work Integrated Learning (WIL)</p>
-    <p>Gained practical experience supporting users and maintaining computer equipment in a hospital environment.</p>
-    <ul>
-      <li>Provided IT help desk support to users.</li>
-      <li>Troubleshot computer hardware, software and network connectivity issues.</li>
-      <li>Assisted with Microsoft Office upgrades.</li>
-      <li>Relocated and connected computers and printers.</li>
-      <li>Assisted with network cable preparation and workstation setup.</li>
-      <li>Supported general computer maintenance and user requests.</li>
-    </ul>
-  </div>
-</section>
+    </section>
 
-<section id="certifications">
-  <div class="eyebrow">CONTINUOUS LEARNING</div>
-  <h2>Certifications & Learning</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>Introduction to Cybersecurity</h3>
-      <p>Cisco Networking Academy</p>
-    </div>
-    <div class="card">
-      <h3>Continuous Learning</h3>
-      <p>Actively developing technical knowledge and exploring opportunities in networking and cybersecurity.</p>
-    </div>
-  </div>
-</section>
+    <!-- ABOUT -->
 
-<section id="contact" class="light">
-  <div class="eyebrow">LET'S CONNECT</div>
-  <h2>Contact Me</h2>
-  <p>I am open to internship opportunities, graduate programmes and entry-level opportunities in the ICT industry.</p>
-  <a class="button" href="mailto:mthembunqobile16@gmail.com">Email Me</a>
-  <a class="button secondary" href="https://github.com/Nqobile20045" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
-</section>
+    <section class="about" id="about">
 
-<footer>
-  <p>Designed with care by Nqobile Seme | 2026</p>
-</footer>
+        <div class="about-content">
+
+            <p class="section-label">A little about me</p>
+            <h2>About Me</h2>
+
+            <p>
+                I am an Information and Communication Technology
+                graduate with practical experience gained through
+                in-service training in an IT environment.
+            </p>
+
+            <p>
+                My journey in IT has allowed me to explore computer
+                troubleshooting, network support, software upgrades
+                and different aspects of technical support.
+                I enjoy solving problems, learning how systems work
+                and finding opportunities to expand my knowledge.
+            </p>
+
+            <p>
+                I am particularly interested in networking and
+                cybersecurity, and I am working towards building
+                a strong foundation in these areas as I grow
+                in my career.
+            </p>
+
+            <div class="about-highlight">
+                <strong>My goal:</strong> To continue learning,
+                gain hands-on experience and grow into a
+                knowledgeable and adaptable IT professional.
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+
+    <section class="skills" id="skills">
+
+        <p class="section-label">What I work with</p>
+        <h2>Technical Skills</h2>
+
+        <div class="skill-list">
+
+            <div class="skill">Networking</div>
+            <div class="skill">IT Support</div>
+            <div class="skill">Troubleshooting</div>
+            <div class="skill">Cisco Packet Tracer</div>
+            <div class="skill">VLAN Configuration</div>
+            <div class="skill">DHCP</div>
+            <div class="skill">Microsoft Office</div>
+            <div class="skill">HTML & CSS</div>
+            <div class="skill">React</div>
+            <div class="skill">Firebase</div>
+            <div class="skill">GitHub</div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section class="projects" id="projects">
+
+        <p class="section-label">Things I've worked on</p>
+        <h2>Featured Projects</h2>
+
+        <p class="project-intro">
+            A collection of technical projects and practical work
+            that reflect my learning, problem-solving skills
+            and growing experience in technology.
+        </p>
+
+        <div class="project-grid">
+
+            <!-- PROJECT 1 -->
+
+            <div class="project-card">
+
+                <span class="project-number">PROJECT 01</span>
+
+                <h3>Network Configuration Lab</h3>
+
+                <p>
+                    Worked on a departmental network configuration
+                    project using a Layer 2 switch and four PCs.
+                    The work focused on creating VLANs, assigning
+                    switch ports and configuring IPv4 addresses
+                    for different departments.
+                </p>
+
+                <div class="project-tags">
+                    <span>VLANs</span>
+                    <span>Layer 2 Switching</span>
+                    <span>IPv4</span>
+                    <span>Switch CLI</span>
+                </div>
+
+                <a href="#network-lab-details" class="project-link">
+                    View project details &rarr;
+                </a>
+
+            </div>
+
+            <!-- PROJECT 2 -->
+
+            <div class="project-card">
+
+                <span class="project-number">PROJECT 02</span>
+
+                <h3>Campus Food Ordering System</h3>
+
+                <p>
+                    Developed a web-based food ordering system
+                    designed to improve the campus food ordering
+                    experience through online orders, order numbers
+                    and order status management.
+                </p>
+
+                <div class="project-tags">
+                    <span>React</span>
+                    <span>Firebase</span>
+                    <span>JavaScript</span>
+                </div>
+
+            </div>
+
+            <!-- PROJECT 3 -->
+
+            <div class="project-card">
+
+                <span class="project-number">PROJECT 03</span>
+
+                <h3>IT Support & Troubleshooting</h3>
+
+                <p>
+                    Gained practical exposure to computer
+                    troubleshooting, software upgrades,
+                    connectivity support and workplace
+                    IT support during in-service training.
+                </p>
+
+                <div class="project-tags">
+                    <span>IT Support</span>
+                    <span>Troubleshooting</span>
+                    <span>Hardware & Software</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- NETWORK CONFIGURATION LAB CASE STUDY -->
+
+        <div class="project-detail" id="network-lab-details">
+
+            <div class="project-detail-header">
+
+                <div>
+                    <p class="section-label">
+                        Featured project / Case study
+                    </p>
+
+                    <h3>Departmental VLAN Configuration</h3>
+
+                    <p>
+                        A university networking project focused on
+                        separating departmental devices into VLANs
+                        and configuring their network connections.
+                    </p>
+                </div>
+
+                <div class="project-tags">
+                    <span>Networking</span>
+                    <span>VLAN Configuration</span>
+                    <span>IPv4 Addressing</span>
+                </div>
+
+            </div>
+
+            <div class="project-detail-grid">
+
+                <!-- OBJECTIVE -->
+
+                <div class="detail-box">
+
+                    <h4>Project objective</h4>
+
+                    <p>
+                        Configure a small departmental network so that
+                        four PCs could be assigned to departmental
+                        VLANs, with structured IP addressing and
+                        controlled communication.
+                    </p>
+
+                </div>
+
+                <!-- NETWORK SETUP -->
+
+                <div class="detail-box">
+
+                    <h4>Network setup</h4>
+
+                    <ul>
+                        <li>One Layer 2 switch</li>
+                        <li>Four PCs connected using Ethernet cables</li>
+                        <li>Console access to the switch CLI using Tera Term</li>
+                        <li>Physical link lights checked during setup</li>
+                    </ul>
+
+                </div>
+
+                <!-- VLAN REQUIREMENTS -->
+
+                <div class="detail-box">
+
+                    <h4>VLAN requirements</h4>
+
+                    <ul>
+                        <li>VLAN 10 – Finance</li>
+                        <li>VLAN 20 – HR</li>
+                        <li>VLAN 30 – IT Support</li>
+                        <li>IT Support assignment was later changed from VLAN 30 to VLAN 40 after a configuration error.</li>
+                    </ul>
+
+                </div>
+
+                <!-- CONFIGURATION WORK -->
+
+                <div class="detail-box">
+
+                    <h4>Configuration work</h4>
+
+                    <ul>
+                        <li>Created and configured departmental VLANs.</li>
+                        <li>Assigned switch ports to the required VLANs.</li>
+                        <li>Reviewed switch interfaces and port assignments.</li>
+                        <li>Configured IPv4 settings on the PCs.</li>
+                    </ul>
+
+                </div>
+
+                <!-- CHALLENGE -->
+
+                <div class="detail-box">
+
+                    <h4>Challenge encountered</h4>
+
+                    <p>
+                        During the configuration process, an error occurred
+                        when assigning the IT Support department to VLAN 30.
+                        The team documented changing the VLAN assignment
+                        to VLAN 40 as part of troubleshooting.
+                    </p>
+
+                </div>
+
+                <!-- SKILLS -->
+
+                <div class="detail-box">
+
+                    <h4>Skills developed</h4>
+
+                    <ul>
+                        <li>Understanding VLAN-based network segmentation</li>
+                        <li>Switch port and interface configuration</li>
+                        <li>Basic IPv4 configuration</li>
+                        <li>Using a command-line interface</li>
+                        <li>Identifying and troubleshooting configuration errors</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="project-note">
+
+                <strong>Project documentation:</strong>
+
+                This was a collaborative university project. The report
+                available for this portfolio documents the physical setup,
+                switch configuration, port assignments and PC IPv4 settings.
+                Specific testing outcomes are not clearly recorded in the
+                available report, so they have not been stated as successful
+                results here.
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- EXPERIENCE -->
+
+    <section class="experience" id="experience">
+
+        <p class="section-label">My professional journey</p>
+        <h2>Experience</h2>
+
+        <div class="experience-card">
+
+            <h3>IT In-Service Training</h3>
+
+            <p class="role">
+                Practical IT Experience
+            </p>
+
+            <p>
+                Gained hands-on experience in an IT workplace
+                through technical support, computer maintenance,
+                software upgrades, connectivity troubleshooting
+                and assisting users with IT-related challenges.
+            </p>
+
+            <ul>
+                <li>Assisted with computer troubleshooting and connectivity issues.</li>
+                <li>Participated in software upgrades and computer configuration.</li>
+                <li>Supported users with technical challenges.</li>
+                <li>Worked with IT equipment and departmental workstation setups.</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- CERTIFICATIONS -->
+
+    <section class="certifications" id="certifications">
+
+        <p class="section-label">Learning & development</p>
+        <h2>Certifications</h2>
+
+        <div class="cert-grid">
+
+            <div class="cert-card">
+
+                <div class="cert-icon">✿</div>
+
+                <h3>Introduction to Cybersecurity</h3>
+
+                <p>
+                    Cisco Networking Academy
+                </p>
+
+            </div>
+
+            <div class="cert-card">
+
+                <div class="cert-icon">✧</div>
+
+                <h3>Continuous Learning</h3>
+
+                <p>
+                    Exploring new technologies, developing
+                    technical knowledge and expanding my
+                    IT skill set.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section class="contact" id="contact">
+
+        <div class="contact-content">
+
+            <p class="section-label">Let's connect</p>
+            <h2>Get in Touch</h2>
+
+            <p>
+                I'm always open to opportunities to learn,
+                collaborate, grow and connect with people
+                in the technology industry.
+            </p>
+
+            <div class="contact-links">
+
+                <a href="mailto:YOUR_EMAIL_HERE"
+                   class="button primary">
+                    Email Me
+                </a>
+
+                <a href="https://github.com/Nqobile20045"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="button secondary">
+                    GitHub
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>&copy; 2026 Nqobile Seme | Designed with intention.</p>
+    </footer>
 
 </body>
 </html>
